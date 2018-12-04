@@ -1,1 +1,1 @@
-Welcome to the curatedMetagenomicDataCuration wiki!
+This page will describe the curation process for curatedMetagenomicData.
