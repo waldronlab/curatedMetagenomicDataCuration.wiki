@@ -24,6 +24,8 @@ Simultaneously, the raw data from each sample were used to calculate the bacteri
 8. Run HUMAnN2
    - 8.1. Curate the HUMAnN2 output
 
+![Curation process](https://github.com/waldronlab/curatedMetagenomicDataCuration/blob/master/inst/cMD_curation_overview.png?raw=true)
+
 ## Overview 
 
 ## 1. Requirements a new dataset has to meet 
