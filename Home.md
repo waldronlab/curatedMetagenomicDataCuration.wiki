@@ -24,9 +24,10 @@ Simultaneously, the raw data from each sample were used to calculate the bacteri
 8. Run HUMAnN2
    - 8.1. Curate the HUMAnN2 output
 
-![Curation process](https://github.com/waldronlab/curatedMetagenomicDataCuration/blob/master/inst/cMD_curation_overview.png?raw=true)
 
 ## Overview 
+
+![Curation process](https://github.com/waldronlab/curatedMetagenomicDataCuration/blob/master/inst/cMD_curation_overview.png?raw=true)
 
 ## 1. Requirements a new dataset has to meet 
 A dataset which shall be included to cmd needs to meet the following requirements: 
@@ -78,7 +79,7 @@ Usually, we have now 3 or more files for the metadata:
 
 It is the goal to have one __final standardized metadata table__, which is a tab separated file. Thereby, each row represents one sample and the different metadata properties are represented in the columns. 
 
-Unfortunately, the approaches for metadata acquisition are different for each study. The way, the metadata is presented is dependent on the author. Therefore, the curator of a new cmd dataset has at the latest now to get familiar with the metadata and the study design. The curator has to figure out, how he/she can join all data tables to one big final metadata table without losing the uniqueness for rows (sample). The joining can only be done, if it is guaranteed that each row from one table is only matched to one row to the other table. There are multiple ways to merge all those tables. As an example, the “Metadata_curation_example” file shows the curation of the metadata for the LassalleF_2017 study, which was done with Rstudio by using the packages readxl, readr, tibble, dplyr and tidyr from CRAN. 
+Unfortunately, the approaches for metadata acquisition are different for each study. The way, the metadata is presented is dependent on the author. Therefore, the curator of a new cmd dataset has at the latest now to get familiar with the metadata and the study design. The curator has to figure out, how he/she can join all data tables to one big final metadata table without losing the uniqueness for rows (sample). The joining can only be done, if it is guaranteed that each row from one table is only matched to one row to the other table. There are multiple ways to merge all those tables. As an example, the [“Metadata_curation_example”](https://github.com/waldronlab/curatedMetagenomicDataCuration/blob/master/inst/Metadata_curation_example.pdf) file shows the curation of the metadata for the LassalleF_2017 study, which was done with Rstudio by using the packages readxl, readr, tibble, dplyr and tidyr from CRAN. 
 
 ## 5. Template table on GitHub 
 With the cmd package, the end-user wants to compare metagenomic samples between studies. Therefore, the metadata has to be standardized according to a [template table](https://github.com/waldronlab/curatedMetagenomicDataCuration/blob/master/inst/extdata/template.csv) which summarizes all yet used descriptions for sample features 
@@ -100,7 +101,7 @@ Here you can find additional information on how you should use the features. Thi
 It is possible, that some metadata features of the new study are not yet described in the template table. In this case, one can __change the template table__ directly in the GitHub repository with adequate care. Click on the pencil symbol (“edit this file”) on the right side above the table to edit the comma separated file. Now you can either add a total new row for new features or you can add allowed values to already existing features (for example adding a new country code to the country row). 
 
 ## 6. Metadata Curation and standardization
-The joint metadata table has now to be standardized by using the guidelines from the template table on GitHub. To acquire an entirely curated metadata table, the curator has may change column names, column content and recalculate values to fit the default unities. The “Metadata_curation_example” file shows some examples for curation. But again, this is different for each dataset and the curator has to use his biological and statistical expertise to curate the metadata. Following a few information about some metadata features.
+The joint metadata table has now to be standardized by using the guidelines from the template table on GitHub. To acquire an entirely curated metadata table, the curator has may change column names, column content and recalculate values to fit the default unities. The [“Metadata_curation_example”](https://github.com/waldronlab/curatedMetagenomicDataCuration/blob/master/inst/Metadata_curation_example.pdf) file shows some examples for curation. But again, this is different for each dataset and the curator has to use his biological and statistical expertise to curate the metadata. Following a few information about some metadata features.
 
 ### 6.1. Required columns in the metadata table 
 * __sampleID.__
